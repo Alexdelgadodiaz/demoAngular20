@@ -1,0 +1,93 @@
+# ==========================
+# Angular / Node
+# ==========================
+
+# Dependencias
+/node_modules/
+
+# Salida de builds Angular
+/dist/
+/out-tsc/
+/build/
+
+# Archivos de lock opcionales (usa solo uno)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Compilación temporal de TypeScript
+*.tsbuildinfo
+
+# ==========================
+# Angular CLI
+# ==========================
+
+.angular/
+.angular/cache/
+.angular/config.json
+
+# ==========================
+# IDE / Editores
+# ==========================
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+*.iml
+
+# ==========================
+# Mac / Linux / Windows basura
+# ==========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================
+# Logs
+# ==========================
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================
+# Environment / Secrets
+# ==========================
+
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Misc
+# ==========================
+
+# Archivos generados por rutas modernas de Angular
+# (no deberían trackearse)
+**/*.ngtypecheck.ts
+**/*.ngfactory.ts
+**/*-ng_summary.json
+
+# Cache de herramientas
+/.cache/
+temp/
+tmp/
+
+# Archivos de pruebas
+/coverage/

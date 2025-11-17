@@ -1,0 +1,28 @@
+/* Estilos globales para la demo */
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+input, button, textarea {
+  font-family: inherit;
+}
+
+/* Simple reset de enlaces */
+a {
+  color: inherit;
+  text-decoration: none;
+}
